@@ -15,4 +15,10 @@ function draw() {
   image(Painting, 0, 0, 600, 800);
   image(Lipstick, 0, 0, 600, 800);
   image(Cigarette, 0, 0, 600, 800);
+
+stroke(25, 25, 25, 180);
+strokeWeight(2);
+
+fill(255, 200, 80, 138);
+triangle(100, 100, 250, 80, 180, 300);
 }
