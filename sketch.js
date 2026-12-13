@@ -9,7 +9,7 @@ function preload() {
   Lipstick = loadImage("assets/lipstick.png");
   Cigarette = loadImage("assets/cigarette.png");
 }
-
+// I used this parent function to make my artist statmement appear bellow my image
 function setup() {
   let canvas = createCanvas(600, 800);
   canvas.parent("sketch-holder");
@@ -575,7 +575,7 @@ fill(0,0,0,fade)
 noStroke()
 rect(0, 0, 600, 800);
 
-//fade in amount
+//fade in for the beginning of the animation
 if (frameCount > 180 && fade > 0) {
   fade = fade - 0.5;
 }
